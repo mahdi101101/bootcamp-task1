@@ -1,0 +1,178 @@
+/* are you ready Good boy? */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-body: #606060;
+    --color-primary: #CC312D;
+    --color-heading: #000000;
+    --color-secondary: #FFF4F8;
+}
+
+@font-face {
+    font-family: vazir;
+    src: url(../assets/font/Vazir-Medium.woff);
+}
+
+html {
+    font-size: 62.5%;
+}
+
+
+/*! size ===>  */
+body {
+    font-family: "vazir";
+    font-size: 1.2rem;
+    padding: 60px;
+}
+
+@media screen and (max-width:760px) {
+    body {
+        padding: 10px;
+    }
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+p {
+    color: var(--color-body);
+}
+
+
+.blogs {
+    background-color: var(--color-secondary);
+    padding: 1rem;
+}
+
+/*? design blog heading */
+.blog--heading {
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.red {
+    color: red;
+}
+
+/*? design all card in the way grid */
+
+/* ! for desktop */
+.blog--list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 20px;
+}
+
+/* ! for medium desktop */
+@media screen and (min-width:960px) and (max-width:1100px) {
+    .blog--list {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+
+
+/* ! for small desktop */
+@media screen and (min-width:670px) and (max-width:960px) {
+    .blog--list {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+
+/* ! for tablet */
+@media screen and (min-width:478px) and (max-width:670px) {
+    .blog--list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+}
+
+/* !for mobile */
+@media screen and (max-width:480px) {
+    .blog--list {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+
+.blog-img img {
+    width: 100%;
+    object-fit: cover;
+}
+
+
+/* ? style card blog */
+.item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    /* box-shadow: .5px .5px 1px var(--color-body); */
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.item:hover {
+    transform: scale(1.02);
+    transition: all .8;
+}
+
+
+
+
+/* ?style blog detail */
+.blog-detail {
+    margin-top: 1.5rem;
+    line-height: 4rem;
+    text-align: right;
+}
+
+/* ?  style button */
+.btn-more {
+    font-family: "vazir";
+    outline: none;
+    border: none;
+    padding: .5rem 1rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.btn-more:hover {
+    background-color: #fff;
+
+}
+
+.btn-more p {
+    color: var(--color-primary);
+}
+
+.detail-more {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
